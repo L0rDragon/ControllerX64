@@ -11,12 +11,17 @@ ControllerX64 es una app para Windows que reúne en un solo lugar todo lo que pa
 - **Iluminación RGB** — controla las luces de tu PC y sincronízalas con el color de la app o con la música.
 - **Modo juego** — detecta tus juegos y cambia lo que se muestra mientras juegas.
 
-## Descargas
+## Descarga e instalación
 
-Descarga la última versión en [Releases](../../releases/latest).
-La app se actualiza sola: cuando hay una versión nueva, te avisa dentro de la aplicación.
+1. Entra en [la última versión](../../releases/latest) y descarga **`ControllerX64-Setup-x.y.z.exe`** (en «Assets»).
+2. Ábrelo. Si Windows muestra «Windows protegió su PC», pulsa **Más información › Ejecutar de todas formas**. El instalador todavía no lleva firma de Microsoft.
+3. Acepta el permiso de administrador y pulsa **Instalar**. Se crea un acceso directo en el escritorio y en el menú Inicio.
 
-Cada versión va firmada digitalmente, y la app solo instala actualizaciones con una firma válida.
+Tienes **7 días de prueba gratis**. Para seguir usándola, copia tu ID en **Opciones › Licencia** y pide tu licencia.
+
+La app se actualiza sola: cuando hay una versión nueva, te avisa dentro de la aplicación. Cada versión va firmada digitalmente, y la app solo instala actualizaciones con una firma válida.
+
+Para desinstalarla: **Configuración de Windows › Aplicaciones › ControllerX64 › Desinstalar**. Tus ajustes se conservan por si la vuelves a instalar.
 
 ## Requisitos
 
